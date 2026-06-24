@@ -1,0 +1,14 @@
+{
+  "url": "https://www.buggcy.com/contact",
+  "title": "Checking your browser before accessing. Just a moment...",
+  "extracted": [
+    {
+      "tag": "h1",
+      "text": "Checking your browser before accessing"
+    },
+    {
+      "tag": "p",
+      "text": "Please wait for up to 5 seconds..."
+    }
+  ]
+}

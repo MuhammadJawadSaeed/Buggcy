@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities */
+@layer utilities {
+  .glass {
+    @apply bg-glass backdrop-blur-md rounded-xl border border-white/10;
+  }
+}
